@@ -1,6 +1,6 @@
-# ChaWallet
+# Sisa Artos
 
-Halaman download resmi ChaWallet: aplikasi catatan keuangan gratis, tanpa iklan, data di perangkatmu.
+Halaman download resmi Sisa Artos: aplikasi catatan keuangan gratis, tanpa iklan, data di perangkatmu.
 
 ## Isi repo
 - `index.html` – halaman utama
